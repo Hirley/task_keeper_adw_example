@@ -14,6 +14,8 @@ Veja [CLAUDE.md](CLAUDE.md) para o fluxo de trabalho (Red → Green → Refactor
 
 ## Fase 2: Funcionalidades Principais
 
+- [x] Adapter HTTP (Rack) mínimo expondo `Task` via API REST (`GET/POST /tasks`,
+      `GET /tasks/:id`, `PATCH /tasks/:id/complete`)
 - [ ] Caso de uso `CreateTask` (porta de entrada) usando `TaskRepository`
 - [ ] Caso de uso `CompleteTask`
 - [ ] Adapter de persistência real (ex.: arquivo ou banco), além do in-memory

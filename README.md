@@ -53,6 +53,43 @@ bundle exec rspec              # suíte de testes
 bundle exec rubocop            # lint
 ```
 
+## API HTTP mínima
+
+Além do scaffold gerado pela `adw`, este repositório inclui uma API REST
+mínima (`lib/adapters/http/tasks_app.rb`) escrita em Rack puro — um adapter
+HTTP que só traduz requisições para chamadas no domínio/porta já existentes,
+sem framework web. Serve como exemplo de um segundo adapter "driving" além
+das specs.
+
+Subindo via Docker Compose:
+
+```bash
+docker compose up web
+```
+
+A API fica disponível em `http://localhost:9292`:
+
+| Método | Rota | Descrição |
+|---|---|---|
+| `GET` | `/tasks` | Lista todas as tasks |
+| `POST` | `/tasks` | Cria uma task (`{"id": "...", "title": "..."}`) |
+| `GET` | `/tasks/:id` | Mostra uma task (404 se não existir) |
+| `PATCH` | `/tasks/:id/complete` | Marca a task como concluída |
+
+Exemplo:
+
+```bash
+curl -X POST http://localhost:9292/tasks \
+  -H "Content-Type: application/json" \
+  -d '{"id":"1","title":"Escrever artigo"}'
+
+curl -X PATCH http://localhost:9292/tasks/1/complete
+```
+
+A persistência é em memória (`Adapters::InMemoryTaskRepository`) — os dados
+somem quando o container é reiniciado, propositalmente, já que é só um
+exemplo.
+
 ## Créditos
 
 - Domínio inspirado em [task_keeper_api](https://github.com/Hirley/task_keeper_api)

@@ -1,5 +1,3 @@
-version: '3.8'
-
 # Stack de observabilidade (Prometheus + Grafana). Suba junto com o
 # docker-compose.yml principal:
 #   docker compose -f docker-compose.yml -f docker-compose.observability.yml up
