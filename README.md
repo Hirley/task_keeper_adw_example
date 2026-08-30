@@ -1,7 +1,7 @@
 # task_keeper_adw_example
 
 Projeto de exemplo gerado com a gem
-[`agentic_dev_workflow`](https://github.com/Hirley/agentic_bootstrap) (`adw`),
+[`agentic_dev_workflow`](https://github.com/Hirley/agentic_dev_workflow) (`adw`),
 inspirado no domínio do
 [task_keeper_api](https://github.com/Hirley/task_keeper_api) — uma aplicação
 Rails full-stack para times organizarem suas demandas.
@@ -57,4 +57,4 @@ bundle exec rubocop            # lint
 
 - Domínio inspirado em [task_keeper_api](https://github.com/Hirley/task_keeper_api)
   (Hirley Esmeraldo Ribeiro).
-- Scaffold gerado por [agentic_dev_workflow](https://github.com/Hirley/agentic_bootstrap).
+- Scaffold gerado por [agentic_dev_workflow](https://github.com/Hirley/agentic_dev_workflow).
