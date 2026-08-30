@@ -1,0 +1,23 @@
+# Gerado por agentic_dev_workflow (perfil: pragmatic)
+
+AllCops:
+  NewCops: enable
+  TargetRubyVersion: 3.1
+
+
+Metrics/MethodLength:
+  Max: 20
+
+Metrics/ClassLength:
+  Max: 200
+
+Style/Documentation:
+  Enabled: false
+
+
+Layout/LineLength:
+  Max: 120
+
+Metrics/BlockLength:
+  Exclude:
+    - 'spec/**/*.rb'
