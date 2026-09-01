@@ -92,6 +92,4 @@ exemplo.
 
 ## Créditos
 
-- Domínio inspirado em [task_keeper_api](https://github.com/Hirley/task_keeper_api)
-  (Hirley Esmeraldo Ribeiro).
 - Scaffold gerado por [agentic_dev_workflow](https://github.com/Hirley/agentic_dev_workflow).
